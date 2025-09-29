@@ -1,0 +1,246 @@
+html{
+    margin-right: 0px;
+    margin-left: 0px;
+    margin-top: 0px;
+    
+
+}
+a{
+    text-decoration: none;
+}
+
+
+#header{
+    position: relative;
+    background-color: rgb(255, 255, 255);
+    color: #888f8f;
+    color: aqua;
+    display: flex;
+    justify-content:space-around ;
+    margin: 0px 0px;
+    padding: 5px 0px 10px 0px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+#img1{
+    height: 33px;
+    width: 268px;
+    margin: 7px 0px 0px 210px;
+}
+#ul11{
+    list-style:none;
+    display: flex;
+    margin: auto;
+    margin: 0 209px  0 0;
+    
+}
+li{
+    padding: 12.95px 9px;
+    font-size: 15px;
+    margin-right: 12px;
+    color: #888f8f;
+    font-family:Arial, Helvetica, sans-serif;
+}
+#about{
+    color: #00a892;
+    font-family:Arial, Helvetica, sans-serif;
+}
+main{
+    margin-top: 80px;
+}
+#md1{
+    display: flex;
+    justify-content: center;
+    margin: 35px 0 0 -14px;
+}
+#md1h1{
+    color: #00a892;
+    font-family: Work Sans, Arial, sans-serif;
+    letter-spacing: -.3px;
+    text-align: center;
+    margin: 34px 0;
+    font-size: 34px;
+    font-weight: normal;
+}
+#d2{
+    display: flex;
+    margin: 0 400px ;
+    padding: 17px;
+    justify-content: center;
+}
+.p1{
+    line-height: 1.75;
+    margin: -0.2em 0px;
+    color: #888f8f;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0px 7px;
+    font-size: 16px;
+   
+}
+.d2d1{
+    padding: 10px;
+}
+#d3{
+    display: flex;
+    margin: 0 400px ;
+    padding: 17px;
+    justify-content: center;
+}
+.d3c{
+    width: 100%;
+    background-color: #00a892;
+    border-radius: 10px;
+    height: 296px;
+    padding: 23px;
+    margin: 15px;
+    color: white;
+    font-family: sans-serif;
+    font-size: 15px;
+}
+#d3{
+    background-color: white;
+    margin-top: 40px;
+    font-family: sans-serif;
+}
+.s1{
+    border: 0px;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    font-family:sans-serif;
+    margin: 53px 34px 54px 60px;
+}
+#d4{
+    display: flex;
+    margin: 10px 416px;
+    padding: 17px;
+    justify-content: space-between;
+    
+
+}
+#logoliste {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    width: 99%;
+    margin: 0;
+}
+.li2 {
+    padding: 12.95px 9px;
+    font-size: 7px;
+    margin-right: 12px;
+    color: #888f8f;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-right: 12px;
+    
+    
+}
+#barchatsawer{
+    width: 744px;
+}
+#ss
+ {
+    background: #e5faf8;
+    background-image: linear-gradient(-45deg, #00ccb103 5%, #3dc7df1a);
+    margin: 3.125rem auto 5.5rem;
+    overflow: hidden;
+    padding: 1.875em 0 .625em;
+    display: flex;
+    justify-content: center;
+}
+.ds{
+    height: 273px;
+    width: 245px;
+    margin: 10px;
+    background-color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+    border-radius: 10px;
+    color: #00a892;
+}
+.ds p{
+    color: #888f8f;
+    font-size: small;
+}
+#ssd1{
+    margin-right: 100px;
+}
+#s22{
+    text-align: center;
+    display: flex;
+    justify-content: center; 
+}
+#s22d{
+    height: 400px;
+    width: 621px;
+    margin-top: 0px;
+    padding: 0 50px;
+}
+.dd11{
+    display: flex;
+    justify-content: center;
+}
+.f1{
+    border-radius: 10px;
+    margin: 12px;
+    text-align: center;
+}
+.f1 img{
+    border-radius: 10px;
+    height: 306px;
+    width: 333px;
+}
+.dd22{
+    display: flex;
+    justify-content: space-between;
+}
+.bt11{
+    margin-left: 50px;
+    color: white;
+    height: 31px;
+    width: 109px;
+    display: flex;
+    justify-content: center;
+    margin: 19px 0px;
+    background-color: #3d83df;
+    border-radius: 4px;
+    border: 0;
+    FONT-SIZE: 11PX;
+    margin-right: 15px;
+}
+.dd22 h2{
+    margin-right: 90px;
+}
+.f1 h2{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #888f8f;
+    font-size: 20px;
+    margin: 22px 90px 21px 12px;
+}
+#ss5{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+#h1f{
+    color:#333;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    margin-top: 100px;
+    letter-spacing: 1px;
+    font-weight: normal;
+}
+#pss5{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #888f8f;
+    margin-top: 150px;
+    margin-bottom: 30px;
+}
+.span1{
+    color: #3d83df;
+}
